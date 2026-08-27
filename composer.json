@@ -1,0 +1,27 @@
+{
+    "name": "yussuf/php-core",
+    "description": "Framework MVC modulaire et léger en PHP POO",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Yussuf",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-session": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Yussuf\\Core\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
